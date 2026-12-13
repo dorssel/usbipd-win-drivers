@@ -4,42 +4,42 @@
     "native,Version=v0.0": {
       "Microsoft.Windows.SDK.CPP": {
         "type": "Direct",
-        "requested": "[10.0.28000.2957, )",
-        "resolved": "10.0.28000.2957",
-        "contentHash": "wkwdJIP3N1brsm/NpILfAs4YRXAtRFDyuq/ia0XnjTzcVmTAbdfxKTPgSiEXlzh1EgtwbkBaxe+0iaSg/LO25g=="
+        "requested": "[10.0.28000.3231, )",
+        "resolved": "10.0.28000.3231",
+        "contentHash": "YDM1QXZJz35mLi3ffPOuagFrAFryc7qMEBYfBljgBNf/VV+PiaomhVUtHoOjIJdUgSk9N+WRqAjp4H5MEprQvQ=="
       },
       "Microsoft.Windows.SDK.CPP.arm64": {
         "type": "Direct",
-        "requested": "[10.0.28000.2957, )",
-        "resolved": "10.0.28000.2957",
-        "contentHash": "3GIX8bKX7dWqOOMAvAUr64P0XDNXS0wGjKUDV3Ls3OojgSJf+m5XXXR9Cp41GAbioLt3CrbpjCFlarzW+6OX0A==",
+        "requested": "[10.0.28000.3231, )",
+        "resolved": "10.0.28000.3231",
+        "contentHash": "aH948RhTErtt1LXbjttBF0bhDPREh94F2OU568IoWU7FFVWAJTORa0zjWeP0AoTe6ReZc96z8IAlsItY3tL21Q==",
         "dependencies": {
-          "Microsoft.Windows.SDK.cpp": "[10.0.28000.2957]"
+          "Microsoft.Windows.SDK.cpp": "[10.0.28000.3231]"
         }
       },
       "Microsoft.Windows.SDK.CPP.x64": {
         "type": "Direct",
-        "requested": "[10.0.28000.2957, )",
-        "resolved": "10.0.28000.2957",
-        "contentHash": "HbxHOY0ZL9EqdClUytn6YRwE5HAg0qWcwcA+TGWELvf3WmVZ3UbZyQqy2s8D/rpejmU0jWpSDoD4wT6XGiUEqA==",
+        "requested": "[10.0.28000.3231, )",
+        "resolved": "10.0.28000.3231",
+        "contentHash": "4whcUtV2Yolc6JmShudlckq4CNmlTKFovZcm+9gJ8HYrDoLSU/Yg4WsEWmrwdB3ODMM1GnC5dQPfKaL+cgJmrA==",
         "dependencies": {
-          "Microsoft.Windows.SDK.cpp": "[10.0.28000.2957]"
+          "Microsoft.Windows.SDK.cpp": "[10.0.28000.3231]"
         }
       },
       "Microsoft.Windows.WDK.ARM64": {
         "type": "Direct",
-        "requested": "[10.0.28000.2526, )",
-        "resolved": "10.0.28000.2526",
-        "contentHash": "19brJon8gdBoaAPz72GIepPIcYmXtVZUeUKPyWDrmA32xnl6WeSdVm4x4Sc94S5/ImC7fsNhh/YA99M1a862dw==",
+        "requested": "[10.0.28000.3231, )",
+        "resolved": "10.0.28000.3231",
+        "contentHash": "qQUe1LlW35m1JQf5XyHEcXpZV7k7cVeSqwxOPwYinGvxZtHT8YJw2lKuB3cixyUkvCRysnN0vIM1uTXkyogzKA==",
         "dependencies": {
           "Microsoft.Windows.SDK.cpp.ARM64": "[10.0.28000, 10.0.28001)"
         }
       },
       "Microsoft.Windows.WDK.x64": {
         "type": "Direct",
-        "requested": "[10.0.28000.2526, )",
-        "resolved": "10.0.28000.2526",
-        "contentHash": "q44V9dYa01f4iqSp6snB9uFhZ7WOoVhh6JSeRFN9887J2onboA8PCu314XMnKaUoEjbs+VXtif8XlS1Eklj1CQ==",
+        "requested": "[10.0.28000.3231, )",
+        "resolved": "10.0.28000.3231",
+        "contentHash": "Jd2FAjuIfgbE/WHha3JIuDGsNCmmtpG9/qZy8xFvWvJ+mhjV5yXIxMQVA5wPxT6SCyqkMmORm5+JUx4rkGTukw==",
         "dependencies": {
           "Microsoft.Windows.SDK.cpp.x64": "[10.0.28000, 10.0.28001)"
         }
